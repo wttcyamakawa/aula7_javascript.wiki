@@ -1,11 +1,11 @@
 ###  Tutorial HTML
 
-<head>
+`<head>`
 
-<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+`<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">`
 
 
-</head>
+`</head>`
 
 
 O codigo acima coloca um icone na tab do navegador.
